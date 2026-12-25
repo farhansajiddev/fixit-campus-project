@@ -943,7 +943,14 @@ button:disabled {
   display: grid;
   place-items: center;
   padding: 1rem;
-  background: var(--primary);
+  /* NUST campus photo under a dark green tint, so the card stays easy to read */
+  background-color: var(--primary);
+  background-image:
+    linear-gradient(rgba(16, 60, 48, 0.55), rgba(16, 60, 48, 0.70)),
+    url("./assets/nust-campus.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
 
 .auth-card {
@@ -952,7 +959,7 @@ button:disabled {
   padding: 1.75rem;
   background: var(--surface);
   border-radius: var(--radius);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
 }
 
 .brand-dark {
