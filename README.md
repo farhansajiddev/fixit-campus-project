@@ -53,6 +53,13 @@ See [`docs/plan.md`](docs/plan.md) for what each workstream covers.
 
 ## Setup and run
 
+### Quickest on Windows: one click
+
+1. Download the repo (Code → **Download ZIP**, then extract it) or `git clone` it.
+2. Double-click **`run-windows.bat`** in the project folder.
+
+The script installs Node.js and MongoDB with `winget` if they are missing, creates `server/.env` with a random secret, installs packages, loads the demo data on the first run, builds the website and opens http://localhost:5000. Keep its window open while you use the app; press Ctrl+C to stop. To reload the demo data, delete `server/.seeded` and run it again. After changing client code, delete `client/dist` so it is rebuilt.
+
 ### Option A: two terminals (development)
 
 You need **Node.js 20+** and **MongoDB**, either local Community Server or a free Atlas cluster.
